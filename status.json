@@ -820,6 +820,10 @@
  ],
  "excluded": [
   {
+   "title": "Garrafinha de presente",
+   "reason": "preço abaixo de R$ 10"
+  },
+  {
    "title": "Garrafinha curvada",
    "reason": "lista de exclusão"
   },
@@ -855,6 +859,6 @@
  "log": [
   "2026-10-08 17:07 ERRO: CalledProcessError(1, ['/Library/Developer/CommandLineTools/usr/bin/python3', 'refresh_products.py'])"
  ],
- "updated_at": "2026-12-07T18:52",
- "checked_at": "2026-12-09T02:44"
+ "updated_at": "2026-12-09T17:57",
+ "checked_at": "2026-12-09T17:57"
 }
