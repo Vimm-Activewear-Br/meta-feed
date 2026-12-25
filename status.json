@@ -2,7 +2,7 @@
  "feed_url": "https://raw.githubusercontent.com/Vimm-Activewear-Br/meta-feed/main/vimm-meta-supplementary-feed.csv",
  "rows": 1233,
  "products_in_feed": 58,
- "variants_in_stock": 617,
+ "variants_in_stock": 595,
  "alerts": [],
  "products": [
   {
@@ -100,7 +100,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-8853532770542-44146400657646.jpg?format=pjpg&width=300",
    "extras": 5,
    "variants": 7,
-   "in_stock": 5,
+   "in_stock": 4,
    "link": "https://www.vimmactivewear.com/products/shorts-de-compressao-preto"
   },
   {
@@ -380,7 +380,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-9244746744046-47191339565294.jpg?format=pjpg&width=300",
    "extras": 3,
    "variants": 35,
-   "in_stock": 20,
+   "in_stock": 16,
    "link": "https://www.vimmactivewear.com/products/conjunto-bermuda-curtinha-top-nadador-de-compressao-com-bolso-preto"
   },
   {
@@ -492,7 +492,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-9244617867502-47191339729134.jpg?format=pjpg&width=300",
    "extras": 3,
    "variants": 35,
-   "in_stock": 25,
+   "in_stock": 20,
    "link": "https://www.vimmactivewear.com/products/conjunto-bermuda-curtinha-top-blusa-de-compressao-com-6-bolsos-preto"
   },
   {
@@ -520,7 +520,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-8934474907886-44867405709550.jpg?format=pjpg&width=300",
    "extras": 2,
    "variants": 35,
-   "in_stock": 15,
+   "in_stock": 12,
    "link": "https://www.vimmactivewear.com/products/conjunto-bermuda-curtinha-top-blusa-de-compressao-preto"
   },
   {
@@ -534,7 +534,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-9245952868590-46343716569326.jpg?format=pjpg&width=300",
    "extras": 3,
    "variants": 28,
-   "in_stock": 20,
+   "in_stock": 16,
    "link": "https://www.vimmactivewear.com/products/conjunto-bermuda-curtinha-preta-top-nadador-de-compressao-com-bolso-branco"
   },
   {
@@ -548,7 +548,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-9245922754798-47191339466990.jpg?format=pjpg&width=300",
    "extras": 2,
    "variants": 28,
-   "in_stock": 5,
+   "in_stock": 4,
    "link": "https://www.vimmactivewear.com/products/conjunto-bermuda-curtinha-preta-top-blusa-de-compressao-branco"
   },
   {
@@ -562,7 +562,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0667/0961/8926/files/meta-sq-9245962502382-47191335698670.jpg?format=pjpg&width=300",
    "extras": 2,
    "variants": 28,
-   "in_stock": 20,
+   "in_stock": 16,
    "link": "https://www.vimmactivewear.com/products/conjunto-bermuda-curtinha-preta-top-blusa-de-compressao-com-6-bolsos-branco"
   },
   {
@@ -859,6 +859,6 @@
  "log": [
   "2026-10-08 17:07 ERRO: CalledProcessError(1, ['/Library/Developer/CommandLineTools/usr/bin/python3', 'refresh_products.py'])"
  ],
- "updated_at": "2026-12-23T23:37",
- "checked_at": "2026-12-25T07:30"
+ "updated_at": "2026-12-25T14:44",
+ "checked_at": "2026-12-25T14:44"
 }
